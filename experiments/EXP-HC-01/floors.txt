@@ -1,0 +1,3 @@
+GET A/A 10.570 M/s floor 3.14%
+SET A/A 6.907 M/s floor 5.83%
+MSET A/A 1.837 M/s floor 2.20%

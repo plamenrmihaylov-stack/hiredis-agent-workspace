@@ -1,0 +1,28 @@
+#01 Format command without interpolation: [0;32mPASSED[0;0m
+#02 Format command with %s string interpolation: [0;32mPASSED[0;0m
+#03 Format command with %s and an empty string: [0;32mPASSED[0;0m
+#04 Format command with an empty string in between proper interpolations: [0;32mPASSED[0;0m
+#05 Format command with %b string interpolation: [0;32mPASSED[0;0m
+#06 Format command with %b and an empty string: [0;32mPASSED[0;0m
+#07 Format command with literal %: [0;32mPASSED[0;0m
+#08 Format command with printf-delegation (int): [0;32mPASSED[0;0m
+#09 Format command with printf-delegation (char): [0;32mPASSED[0;0m
+#10 Format command with printf-delegation (short): [0;32mPASSED[0;0m
+#11 Format command with printf-delegation (long): [0;32mPASSED[0;0m
+#12 Format command with printf-delegation (long long): [0;32mPASSED[0;0m
+#13 Format command with printf-delegation (unsigned int): [0;32mPASSED[0;0m
+#14 Format command with printf-delegation (unsigned char): [0;32mPASSED[0;0m
+#15 Format command with printf-delegation (unsigned short): [0;32mPASSED[0;0m
+#16 Format command with printf-delegation (unsigned long): [0;32mPASSED[0;0m
+#17 Format command with printf-delegation (unsigned long long): [0;32mPASSED[0;0m
+#18 Format command with printf-delegation (float): [0;32mPASSED[0;0m
+#19 Format command with printf-delegation (double): [0;32mPASSED[0;0m
+#20 Format command with unhandled printf format (specifier 'p' not supported): [0;32mPASSED[0;0m
+#21 Format command with invalid printf format (specifier missing): [0;32mPASSED[0;0m
+#22 Format command by passing argc/argv without lengths: [0;32mPASSED[0;0m
+#23 Format command by passing argc/argv with lengths: [0;32mPASSED[0;0m
+#24 Format command into sds by passing argc/argv without lengths: [0;32mPASSED[0;0m
+#25 Format command into sds by passing argc/argv with lengths: [0;32mPASSED[0;0m
+25 upstream formatting tests, 0 failed
+PASS 4052 RESP byte comparisons incl. final NUL, plus NULL target
+a8b1552a293184d6686e97202bde0e0ade3a86e937756d3b06da948cb72f0687  build/base

@@ -1,0 +1,23 @@
+diff --git a/source/hiredis.c b/source/hiredis.c
+index e77e3fd..4ec4899 100644
+--- a/source/hiredis.c
++++ b/source/hiredis.c
+@@ -671,7 +671,17 @@ long long redisFormatCommandArgv(char **target, int argc, const char **argv, con
+     pos = sprintf(cmd,"*%d\r\n",argc);
+     for (j = 0; j < argc; j++) {
+         len = argvlen ? argvlen[j] : strlen(argv[j]);
+-        pos += sprintf(cmd+pos,"$%zu\r\n",len);
++        if (len < 100) {
++            unsigned n = (unsigned)len;
++            cmd[pos++] = '$';
++            if (n >= 10)
++                cmd[pos++] = (char)('0' + n / 10);
++            cmd[pos++] = (char)('0' + n % 10);
++            cmd[pos++] = '\r';
++            cmd[pos++] = '\n';
++        } else {
++            pos += sprintf(cmd+pos,"$%zu\r\n",len);
++        }
+         memcpy(cmd+pos,argv[j],len);
+         pos += len;
+         cmd[pos++] = '\r';

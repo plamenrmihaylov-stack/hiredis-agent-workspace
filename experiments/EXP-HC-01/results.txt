@@ -1,0 +1,7 @@
+GET A/A 10.570 M/s floor 3.14%
+  10.514 -> 22.324 M/s +112.33%
+SET A/A 6.907 M/s floor 5.83%
+  6.887 -> 10.503 M/s +52.51%
+MSET A/A 1.837 M/s floor 2.20%
+  1.843 -> 12.274 M/s +566.11%
+Timing gate PASS

@@ -1,0 +1,12 @@
+     38 [unknown]
+     33 redisFormatCommandArgv
+      6 countDigits
+      6 bulklen
+      5 memcpy@plt
+      4 memcpy
+      4 cfree
+      4 __sprintf_chk
+      1 strchrnul@plt
+      1 malloc
+      1 main
+      1 hi_malloc
