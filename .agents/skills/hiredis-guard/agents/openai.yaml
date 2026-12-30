@@ -1,0 +1,3 @@
+interface:
+  display_name: "Hiredis Guard"
+  short_description: "Isolate Hiredis optimization workers with Bubblewrap"
